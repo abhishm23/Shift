@@ -12,3 +12,5 @@ uploads/*.tmp
 uploads/*.csv
 *.log
 .agents/
+ORIGINAL_REQUEST.md
+graphify-out/
